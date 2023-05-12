@@ -22,6 +22,22 @@ Il permet:
 
 ## Problèmes rencontrés
 
+L'annonce de la consigne etant de réaliser une application en temps réel, en aient à disposition uniquement quatre journées de cours pour la réalisation du projet, vois-ci comment les journées se sont deroulées:
+jour 1: la formation du groupe a été effectuée et une réunion pour decider le sujet a eu lieu.
+jour 2: le sujet a été enoncé au prof qui l'a validé. à la fin du cours on a realisé que notre projet ne réponds pas au principe d'application en temps réel, donc on a essayé de trouver une resolution à ça, la question suivante se pose: changer de sujet ou essayer de l'adapter? aucune réponse a été donnée.
+jour 3: entre les deux jours de cours, le developpement de l'application a avancé, on a donc pris l'option de adapter le fonctionnement de l'application pour la transformere en 'temps réel'.
+
+Le concept de 'temps réel' s'applique dans notre application plustôt dans la partie input
+
+
+
+
+
+
+
+
+
+
 Le principe de notre application etant une application plustôt de type evennementiel, on a du adapter le fonctionnement et la logique de notree application pour la faire devenir de type 'en temps réelle'.
 
 

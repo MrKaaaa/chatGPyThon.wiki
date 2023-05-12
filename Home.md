@@ -21,4 +21,8 @@ Il permet:
 - l'insertion d'un style de réponse de l'email, qui peux ètre: formel, informel. 
 
 ## Problèmes rencontrés
+
+Le principe de notre application etant une application plustôt de type evennementiel, on a du adapter le fonctionnement et la logique de notree application pour la faire devenir de type 'en temps réelle'.
+
+
 ## Conclusion

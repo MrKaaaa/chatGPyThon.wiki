@@ -13,8 +13,12 @@ Le backend met à disposition un 'endpoint' qui sera appelé par le frontent en 
 
 ### Frontend
 Le frontend est réalisé avec le framework "ReactJS"
+La librairie 'Material UI' a été utilisée pour styler l'application
 
-Il permet simplement l'insertion du texte (body) de l'email auquel on veux répondre dans un champ de texte.
+Il permet:
+- l'insertion du texte (body) de l'email auquel on veux répondre dans un champ de texte.
+- l'insertion du ton de réponse de l'email, les possibilités sont: Neutre, Heureux, Faché, comprehensif, triste.
+- l'insertion d'un style de réponse de l'email, qui peux ètre: formel, informel. 
 
 ## Problèmes rencontrés
 ## Conclusion

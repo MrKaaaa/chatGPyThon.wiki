@@ -9,11 +9,17 @@ Elle est divisée en deux parties, frontend et backend.
 Le backend est réalisé avec python.
 Ceci permet d'utiliser faciliment le concept de "Thread" avec le module 'threading' (https://docs.python.org/3/library/threading.html).
 
-La librairie Flask a été utilisée pour créer l'application web (https://flask.palletsprojects.com/en/2.3.x/).
+#### Libraries
 
-la librarie Openai a été utilisée pour appeler l'api de 'openai' (https://platform.openai.com/docs/libraries).
+- La bibliothèque Flask a été utilisée pour créer l'application web (https://pypi.org/project/Flask/).
 
+- La bibliothèque flask_cors a été utilisée pour admettre les cors sur l'application web (https://pypi.org/project/Flask-Cors/).
 
+- La bibliothèque swagger_ui a été utilisée pour documenter l'api crée avec flask (https://pypi.org/project/flask-swagger-ui/).
+
+- la bibliothèque Openai a été utilisée pour appeler l'api de 'openai' (https://platform.openai.com/docs/libraries).
+
+#### Fonctionnement
 
 Le backend met à disposition un 'endpoint' qui sera appelé par le frontent en fournissant le texte de l'email qu'on veux processer.
 

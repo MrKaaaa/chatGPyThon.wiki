@@ -7,7 +7,13 @@ Elle est divisée en deux parties, frontend et backend.
 ### Backend
 
 Le backend est réalisé avec python.
-Ceci permet d'utiliser faciliment le concept de "Thread" avec la librarie ''.
+Ceci permet d'utiliser faciliment le concept de "Thread" avec le module 'threading' (https://docs.python.org/3/library/threading.html).
+
+La librairie Flask a été utilisée pour créer l'application web (https://flask.palletsprojects.com/en/2.3.x/).
+
+la librarie Openai a été utilisée pour appeler l'api de 'openai' (https://platform.openai.com/docs/libraries).
+
+
 
 Le backend met à disposition un 'endpoint' qui sera appelé par le frontent en fournissant le texte de l'email qu'on veux processer.
 
@@ -27,7 +33,7 @@ jour 1: la formation du groupe a été effectuée et une réunion pour decider l
 jour 2: le sujet a été enoncé au prof qui l'a validé. à la fin du cours on a realisé que notre projet ne réponds pas au principe d'application en temps réel, donc on a essayé de trouver une resolution à ça, la question suivante se pose: changer de sujet ou essayer de l'adapter? aucune réponse a été donnée.
 jour 3: entre les deux jours de cours, le developpement de l'application a avancé, on a donc pris l'option de adapter le fonctionnement de l'application pour la transformere en 'temps réel'.
 
-Le concept de 'temps réel' s'applique dans notre application plustôt dans la partie input
+Le concept de 'temps réel' s'applique dans notre application plustôt dans la partie input, 
 
 
 

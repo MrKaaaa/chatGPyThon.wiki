@@ -21,7 +21,7 @@ Ceci permet d'utiliser faciliment le concept de "Thread" avec le module 'threadi
 
 #### Fonctionnement
 
-Le backend met à disposition un 'endpoint' qui sera appelé par le frontent en fournissant le texte de l'email qu'on veux processer.
+Le backend met à disposition un 'endpoint' qui sera appelé par le frontent en fournissant le texte de l'email qu'on veux processer, et les parametres qui définissent le style de réponse, et d'autres  (tout ceci à travers la valeur 'input', qui sera passée à travers de l'URL).
 
 ### Frontend
 Le frontend est réalisé avec le framework "ReactJS"
@@ -31,26 +31,17 @@ Il permet:
 - l'insertion du texte (body) de l'email auquel on veux répondre dans un champ de texte.
 - l'insertion du ton de réponse de l'email, les possibilités sont: Neutre, Heureux, Faché, comprehensif, triste.
 - l'insertion d'un style de réponse de l'email, qui peux ètre: formel, informel. 
+- l'insertion de parametres qui permettent de contextualiser la réponse du mail.
 
 ## Problèmes rencontrés
 
-L'annonce de la consigne etant de réaliser une application en temps réel, en aient à disposition uniquement quatre journées de cours pour la réalisation du projet, vois-ci comment les journées se sont deroulées:
-jour 1: la formation du groupe a été effectuée et une réunion pour decider le sujet a eu lieu.
-jour 2: le sujet a été enoncé au prof qui l'a validé. à la fin du cours on a realisé que notre projet ne réponds pas au principe d'application en temps réel, donc on a essayé de trouver une resolution à ça, la question suivante se pose: changer de sujet ou essayer de l'adapter? aucune réponse a été donnée.
-jour 3: entre les deux jours de cours, le developpement de l'application a avancé, on a donc pris l'option de adapter le fonctionnement de l'application pour la transformere en 'temps réel'.
+Le concept de 'temps réel' s'applique dans notre application plustôt dans la partie input, dans le sens que l'application est en écoute permanent et à chaque input reçu de l'utilisateur, l'application devrais envoier et modifier la requéte à l'api de OpenAi.
+Vu que chacque requete à l'api OpenAi a un cout financier, on a du changer de concept pour éviter de engendrer trop de dépenses pour le projet.
 
-Le concept de 'temps réel' s'applique dans notre application plustôt dans la partie input, 
+On est donc partis sur le concept du 'delay'.
+deux processus sont en marche paralléle, un qui est en écoute permanente de l'input de l'utilisateur(qui sera envoyé à chacque caractére typé), et l'autre qui observe le temps passé entre les inputs de l'utilisateur, quand celui-ci detecte qu'il n'y a plus d'input dans les dernières n° (3 par exemple) secondes, alors il declenche l'appel à l'api.
 
-
-
-
-
-
-
-
-
-
-Le principe de notre application etant une application plustôt de type evennementiel, on a du adapter le fonctionnement et la logique de notree application pour la faire devenir de type 'en temps réelle'.
+Donc normalement ceci devrais s'appliquer dans le backend (mais cela ne c'est pas encore appliqué).
 
 
 ## Conclusion

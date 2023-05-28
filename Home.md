@@ -41,7 +41,9 @@ Vu que chacque requete à l'api OpenAi a un cout financier, on a du changer de c
 On est donc partis sur le concept du 'delay'.
 deux processus sont en marche paralléle, un qui est en écoute permanente de l'input de l'utilisateur(qui sera envoyé à chacque caractére typé), et l'autre qui observe le temps passé entre les inputs de l'utilisateur, quand celui-ci detecte qu'il n'y a plus d'input dans les dernières n° (3 par exemple) secondes, alors il declenche l'appel à l'api.
 
-Donc normalement ceci devrais s'appliquer dans le backend (mais cela ne c'est pas encore appliqué).
+Donc normalement ceci devrais s'appliquer dans le backend, mais cela n'est pas encore appliqué dans l'application.
 
 
 ## Conclusion
+
+Une chose que notre projet nous a fait rendre compte et que heuresement qu'il existent des librairies comme celles utilisées dans le projet qui permettent de gerer des threads différents et qui permettent d'améliorer les performances de l'application.
